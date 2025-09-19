@@ -1,0 +1,3 @@
+[submodule "libs/hello"]
+	path = libs/hello
+	url = https://github.com/sadaf886/git_demonew_10.git
